@@ -3,5 +3,50 @@
   "tag": "Online party game · browser",
   "detail": "Blend into a crowd of NPCs. One bullet each. Play with friends.",
   "status": "live",
-  "order": 10
+  "order": 10,
+  "shots": {
+    "steps": [
+      {
+        "click": "#btnSolo"
+      },
+      {
+        "wait": 400
+      },
+      {
+        "click": "#btnStart"
+      },
+      {
+        "wait": 4000
+      },
+      {
+        "mouse": [
+          700,
+          300
+        ]
+      },
+      {
+        "down": "KeyD"
+      },
+      {
+        "wait": 1200
+      }
+    ],
+    "count": 3,
+    "every": 1800,
+    "between": [
+      {
+        "up": "KeyD"
+      },
+      {
+        "down": "KeyS"
+      },
+      {
+        "mouse": [
+          500,
+          450
+        ]
+      }
+    ],
+    "clip": "canvas"
+  }
 }
