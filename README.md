@@ -2,7 +2,7 @@
 
 Online party game: blend into a crowd of NPCs, one bullet each. Host a room and send friends the link (PeerJS, no server).
 
-- **Play:** https://dandoesgamedev.github.io/bladeinthedark.io/
+- **Play:** https://dandoesgamedev.github.io/bulletinthedark.io/
 - **Hub:** https://dandoesgamedev.github.io/
 - Moved from `dandoesgamedev.github.io/bullet-in-the-dark/` (old URL redirects here).
 
